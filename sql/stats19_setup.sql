@@ -57,8 +57,7 @@ CREATE TABLE vehicle (
 );
 
 -- One row per casualty in a collision
--- Note: vehicle_reference is 0 for casualties not in a vehicle
--- (e.g. pedestrians), so there is no foreign key to vehicle.
+-- Note: pedestrains are linked to the vehicle the hit them.
 CREATE TABLE casualty (
     collision_index     TEXT NOT NULL,
     casualty_reference  INTEGER NOT NULL,
