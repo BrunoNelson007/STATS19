@@ -1,0 +1,15 @@
+## Dashboard: Is darkness a real problem in our collision data?
+
+Yes, as an association.Collisions on unlit roads are more likely to be fatal or serious than daylight ones: 37.0% against 30.2% on rural roads and 29.6% against 22.8% on urban roads. On rural roads the gap holds at every speed limit, by 4.6 to 7.9 percentage points.
+
+This is an association, not proof of cause: road class, junction type and weather are not controlled for, the comparison covers unlit darkness only, and it shows severity once a collision happens, not how often collisions occur in the dark.
+
+Among casualties, motorcycle occupants have the highest fatal-or-serious share (about 38% of riders, 50% of passengers) against 16-17% in cars, vans and buses, while pedestrians face about 30-35% whatever hit them. Collisions are steady through the year at roughly 7,200 to 9,200 a month, peaking in November.
+
+![Darkness page](PowerBI/darkness.png)
+![Road users page](PowerBI/road_users.png)
+![Monthly trend page](PowerBI/monthly_trend.png)
+
+Full dashboard: [PDF](PowerBI/analysis_visuals.pdf) · Source file: [analysis visuals.pbix] (open in Power BI Desktop)
+
+Data:** DfT STATS19, 2025 (~101.5k collisions, ~127.9k casualties). SQL in `sql/`, dashboard inputs in `data/powerbi/`.
